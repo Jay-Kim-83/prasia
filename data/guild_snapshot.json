@@ -76,17 +76,17 @@
           "realm": "론도 01"
         },
         {
-          "nickname": "짐승실장",
-          "job": "야만투사",
-          "level": 92,
-          "conquestGrade": 24,
-          "realm": "론도 01"
-        },
-        {
           "nickname": "영무",
           "job": "집행관",
           "level": 92,
           "conquestGrade": 25,
+          "realm": "론도 01"
+        },
+        {
+          "nickname": "짐승실장",
+          "job": "야만투사",
+          "level": 92,
+          "conquestGrade": 24,
           "realm": "론도 01"
         },
         {
@@ -391,17 +391,17 @@
           "realm": "론도 01"
         },
         {
-          "nickname": "치명적인알고리즘",
-          "job": "주문각인사",
-          "level": 93,
-          "conquestGrade": 26,
-          "realm": "론도 01"
-        },
-        {
           "nickname": "식후삼십분",
           "job": "향사수",
           "level": 93,
           "conquestGrade": 25,
+          "realm": "론도 01"
+        },
+        {
+          "nickname": "치명적인알고리즘",
+          "job": "주문각인사",
+          "level": 93,
+          "conquestGrade": 26,
           "realm": "론도 01"
         },
         {
@@ -1112,15 +1112,15 @@
           "realm": "론도 02"
         },
         {
-          "nickname": "섀도우헌터",
-          "job": "주문각인사",
+          "nickname": "사마귀",
+          "job": "심연추방자",
           "level": 92,
           "conquestGrade": 24,
           "realm": "론도 02"
         },
         {
-          "nickname": "사마귀",
-          "job": "심연추방자",
+          "nickname": "섀도우헌터",
+          "job": "주문각인사",
           "level": 92,
           "conquestGrade": 24,
           "realm": "론도 02"
@@ -1140,13 +1140,6 @@
           "realm": "론도 02"
         },
         {
-          "nickname": "호랑",
-          "job": "야만투사",
-          "level": 92,
-          "conquestGrade": 24,
-          "realm": "론도 02"
-        },
-        {
           "nickname": "활신",
           "job": "향사수",
           "level": 92,
@@ -1154,9 +1147,16 @@
           "realm": "론도 02"
         },
         {
+          "nickname": "호랑",
+          "job": "야만투사",
+          "level": 92,
+          "conquestGrade": 24,
+          "realm": "론도 02"
+        },
+        {
           "nickname": "메두사",
           "job": "집행관",
-          "level": 91,
+          "level": 92,
           "conquestGrade": 24,
           "realm": "론도 02"
         },
@@ -1338,7 +1338,7 @@
         {
           "nickname": "블컴",
           "job": "집행관",
-          "level": 93,
+          "level": 94,
           "conquestGrade": 26,
           "realm": "론도 03"
         },
@@ -1533,6 +1533,34 @@
         }
       ]
     },
+    "메론빙수|론도": {
+      "guildName": "메론빙수",
+      "world": "론도",
+      "memberCount": 3,
+      "members": [
+        {
+          "nickname": "일루",
+          "job": "향사수",
+          "level": 88,
+          "conquestGrade": 22,
+          "realm": "론도 03"
+        },
+        {
+          "nickname": "CU",
+          "job": "집행관",
+          "level": 87,
+          "conquestGrade": 21,
+          "realm": "론도 03"
+        },
+        {
+          "nickname": "레스토",
+          "job": "집행관",
+          "level": 85,
+          "conquestGrade": 20,
+          "realm": "론도 03"
+        }
+      ]
+    },
     "해결사|론도": {
       "guildName": "해결사",
       "world": "론도",
@@ -1592,34 +1620,6 @@
           "job": "주문각인사",
           "level": 82,
           "conquestGrade": 19,
-          "realm": "론도 03"
-        }
-      ]
-    },
-    "메론빙수|론도": {
-      "guildName": "메론빙수",
-      "world": "론도",
-      "memberCount": 3,
-      "members": [
-        {
-          "nickname": "일루",
-          "job": "향사수",
-          "level": 88,
-          "conquestGrade": 22,
-          "realm": "론도 03"
-        },
-        {
-          "nickname": "CU",
-          "job": "집행관",
-          "level": 87,
-          "conquestGrade": 21,
-          "realm": "론도 03"
-        },
-        {
-          "nickname": "레스토",
-          "job": "집행관",
-          "level": 85,
-          "conquestGrade": 20,
           "realm": "론도 03"
         }
       ]
@@ -3079,15 +3079,15 @@
           "realm": "라인소프 01"
         },
         {
-          "nickname": "우사기",
-          "job": "주문각인사",
+          "nickname": "큰곰",
+          "job": "야만투사",
           "level": 94,
           "conquestGrade": 26,
           "realm": "라인소프 01"
         },
         {
-          "nickname": "큰곰",
-          "job": "야만투사",
+          "nickname": "우사기",
+          "job": "주문각인사",
           "level": 94,
           "conquestGrade": 26,
           "realm": "라인소프 01"
@@ -3527,14 +3527,14 @@
           "realm": "라인소프 01"
         },
         {
-          "nickname": "야투",
+          "nickname": "왕씨첫째",
           "job": "집행관",
           "level": 88,
           "conquestGrade": 22,
           "realm": "라인소프 01"
         },
         {
-          "nickname": "왕씨첫째",
+          "nickname": "야투",
           "job": "집행관",
           "level": 88,
           "conquestGrade": 22,
@@ -4691,7 +4691,7 @@
         {
           "nickname": "망두였던것",
           "job": "심연추방자",
-          "level": 83,
+          "level": 84,
           "conquestGrade": 15,
           "realm": "라인소프 03"
         },
@@ -4999,7 +4999,7 @@
         {
           "nickname": "원희",
           "job": "태양감시자",
-          "level": 85,
+          "level": 86,
           "conquestGrade": 21,
           "realm": "라인소프 04"
         },
@@ -5606,15 +5606,15 @@
           "realm": "라인소프 05"
         },
         {
-          "nickname": "시스",
-          "job": "주문각인사",
+          "nickname": "잡스",
+          "job": "향사수",
           "level": 93,
           "conquestGrade": 26,
           "realm": "라인소프 05"
         },
         {
-          "nickname": "잡스",
-          "job": "향사수",
+          "nickname": "시스",
+          "job": "주문각인사",
           "level": 93,
           "conquestGrade": 26,
           "realm": "라인소프 05"
@@ -6019,17 +6019,17 @@
           "realm": "아민타 01"
         },
         {
-          "nickname": "냥냥이",
-          "job": "집행관",
-          "level": 85,
-          "conquestGrade": 10,
-          "realm": "아민타 01"
-        },
-        {
           "nickname": "파벳",
           "job": "태양감시자",
           "level": 85,
           "conquestGrade": 21,
+          "realm": "아민타 01"
+        },
+        {
+          "nickname": "냥냥이",
+          "job": "집행관",
+          "level": 85,
+          "conquestGrade": 10,
           "realm": "아민타 01"
         },
         {
@@ -6329,7 +6329,7 @@
         {
           "nickname": "딸배",
           "job": "심연추방자",
-          "level": 85,
+          "level": 86,
           "conquestGrade": 20,
           "realm": "아민타 01"
         },
@@ -6460,13 +6460,6 @@
           "realm": "아민타 02"
         },
         {
-          "nickname": "피닛",
-          "job": "심연추방자",
-          "level": 93,
-          "conquestGrade": 25,
-          "realm": "아민타 02"
-        },
-        {
           "nickname": "나리",
           "job": "향사수",
           "level": 93,
@@ -6478,6 +6471,13 @@
           "job": "태양감시자",
           "level": 93,
           "conquestGrade": 26,
+          "realm": "아민타 02"
+        },
+        {
+          "nickname": "피닛",
+          "job": "심연추방자",
+          "level": 93,
+          "conquestGrade": 25,
           "realm": "아민타 02"
         },
         {
@@ -6782,17 +6782,17 @@
           "realm": "아민타 02"
         },
         {
-          "nickname": "이모뉨",
-          "job": "집행관",
-          "level": 89,
-          "conquestGrade": 24,
-          "realm": "아민타 02"
-        },
-        {
           "nickname": "스파토이",
           "job": "집행관",
           "level": 89,
           "conquestGrade": 22,
+          "realm": "아민타 02"
+        },
+        {
+          "nickname": "이모뉨",
+          "job": "집행관",
+          "level": 89,
+          "conquestGrade": 24,
           "realm": "아민타 02"
         },
         {
@@ -7246,7 +7246,7 @@
         {
           "nickname": "꼬부장",
           "job": "주문각인사",
-          "level": 91,
+          "level": 92,
           "conquestGrade": 24,
           "realm": "아민타 03"
         },
@@ -7351,7 +7351,7 @@
         {
           "nickname": "DEEP",
           "job": "환영검사",
-          "level": 88,
+          "level": 89,
           "conquestGrade": 22,
           "realm": "아민타 03"
         },
@@ -7874,15 +7874,15 @@
           "realm": "아민타 04"
         },
         {
-          "nickname": "뽀야",
-          "job": "주문각인사",
+          "nickname": "근당께랑",
+          "job": "야만투사",
           "level": 94,
           "conquestGrade": 26,
           "realm": "아민타 04"
         },
         {
-          "nickname": "근당께랑",
-          "job": "야만투사",
+          "nickname": "뽀야",
+          "job": "주문각인사",
           "level": 94,
           "conquestGrade": 26,
           "realm": "아민타 04"
@@ -8455,15 +8455,15 @@
           "realm": "아민타 05"
         },
         {
-          "nickname": "윈터",
-          "job": "야만투사",
+          "nickname": "악덕",
+          "job": "집행관",
           "level": 94,
           "conquestGrade": 26,
           "realm": "아민타 05"
         },
         {
-          "nickname": "악덕",
-          "job": "집행관",
+          "nickname": "윈터",
+          "job": "야만투사",
           "level": 94,
           "conquestGrade": 26,
           "realm": "아민타 05"
@@ -8695,7 +8695,7 @@
         {
           "nickname": "도하아빠",
           "job": "집행관",
-          "level": 91,
+          "level": 92,
           "conquestGrade": 24,
           "realm": "아민타 05"
         },
@@ -9019,7 +9019,7 @@
     "고스톱|가리안": {
       "guildName": "고스톱",
       "world": "가리안",
-      "memberCount": 36,
+      "memberCount": 37,
       "members": [
         {
           "nickname": "킷사마",
@@ -9272,6 +9272,13 @@
           "level": 82,
           "conquestGrade": 20,
           "realm": "가리안 01"
+        },
+        {
+          "nickname": "기미히끼잉",
+          "job": "집행관",
+          "level": 82,
+          "conquestGrade": 19,
+          "realm": "가리안 01"
         }
       ]
     },
@@ -9346,7 +9353,7 @@
         {
           "nickname": "힐줄게",
           "job": "주문각인사",
-          "level": 89,
+          "level": 90,
           "conquestGrade": 23,
           "realm": "가리안 01"
         },
@@ -9596,15 +9603,15 @@
           "realm": "가리안 02"
         },
         {
-          "nickname": "아니그게아니라",
-          "job": "집행관",
+          "nickname": "씸바",
+          "job": "환영검사",
           "level": 92,
           "conquestGrade": 24,
           "realm": "가리안 02"
         },
         {
-          "nickname": "씸바",
-          "job": "환영검사",
+          "nickname": "아니그게아니라",
+          "job": "집행관",
           "level": 92,
           "conquestGrade": 24,
           "realm": "가리안 02"
@@ -9817,7 +9824,7 @@
     "전설|가리안": {
       "guildName": "전설",
       "world": "가리안",
-      "memberCount": 19,
+      "memberCount": 18,
       "members": [
         {
           "nickname": "산이",
@@ -9944,13 +9951,6 @@
           "level": 88,
           "conquestGrade": 21,
           "realm": "가리안 02"
-        },
-        {
-          "nickname": "더블오건담",
-          "job": "환영검사",
-          "level": 87,
-          "conquestGrade": 21,
-          "realm": "가리안 02"
         }
       ]
     },
@@ -10027,7 +10027,7 @@
     "동물의숲|가리안": {
       "guildName": "동물의숲",
       "world": "가리안",
-      "memberCount": 5,
+      "memberCount": 6,
       "members": [
         {
           "nickname": "타이거",
@@ -10062,6 +10062,13 @@
           "job": "야만투사",
           "level": 87,
           "conquestGrade": 20,
+          "realm": "가리안 02"
+        },
+        {
+          "nickname": "킹승호",
+          "job": "집행관",
+          "level": 87,
+          "conquestGrade": 21,
           "realm": "가리안 02"
         }
       ]
@@ -10702,17 +10709,17 @@
           "realm": "가리안 03"
         },
         {
-          "nickname": "실이",
-          "job": "집행관",
-          "level": 93,
-          "conquestGrade": 25,
-          "realm": "가리안 03"
-        },
-        {
           "nickname": "슈란",
           "job": "야만투사",
           "level": 93,
           "conquestGrade": 26,
+          "realm": "가리안 03"
+        },
+        {
+          "nickname": "실이",
+          "job": "집행관",
+          "level": 93,
+          "conquestGrade": 25,
           "realm": "가리안 03"
         },
         {
@@ -10730,17 +10737,17 @@
           "realm": "가리안 03"
         },
         {
-          "nickname": "팰리",
-          "job": "집행관",
-          "level": 92,
-          "conquestGrade": 26,
+          "nickname": "겨울엔뿡이",
+          "job": "환영검사",
+          "level": 93,
+          "conquestGrade": 24,
           "realm": "가리안 03"
         },
         {
-          "nickname": "겨울엔뿡이",
-          "job": "환영검사",
-          "level": 92,
-          "conquestGrade": 24,
+          "nickname": "팰리",
+          "job": "집행관",
+          "level": 93,
+          "conquestGrade": 26,
           "realm": "가리안 03"
         },
         {
@@ -11171,17 +11178,17 @@
           "realm": "가리안 04"
         },
         {
-          "nickname": "보더콜리",
-          "job": "야만투사",
-          "level": 88,
-          "conquestGrade": 22,
-          "realm": "가리안 04"
-        },
-        {
           "nickname": "좋은하루요",
           "job": "태양감시자",
           "level": 88,
           "conquestGrade": 20,
+          "realm": "가리안 04"
+        },
+        {
+          "nickname": "보더콜리",
+          "job": "야만투사",
+          "level": 88,
+          "conquestGrade": 22,
           "realm": "가리안 04"
         },
         {
@@ -12294,7 +12301,7 @@
           "nickname": "뷰티",
           "job": "집행관",
           "level": 91,
-          "conquestGrade": 23,
+          "conquestGrade": 24,
           "realm": "사도바 01"
         },
         {
@@ -12536,15 +12543,15 @@
           "realm": "사도바 01"
         },
         {
-          "nickname": "박보검",
-          "job": "집행관",
-          "level": 86,
+          "nickname": "바로너",
+          "job": "심연추방자",
+          "level": 85,
           "conquestGrade": 19,
           "realm": "사도바 01"
         },
         {
-          "nickname": "바로너",
-          "job": "심연추방자",
+          "nickname": "박보검",
+          "job": "집행관",
           "level": 85,
           "conquestGrade": 19,
           "realm": "사도바 01"
@@ -13323,7 +13330,7 @@
           "nickname": "매국노",
           "job": "집행관",
           "level": 93,
-          "conquestGrade": 25,
+          "conquestGrade": 26,
           "realm": "사도바 03"
         },
         {
@@ -13341,17 +13348,17 @@
           "realm": "사도바 03"
         },
         {
-          "nickname": "산산",
-          "job": "태양감시자",
-          "level": 93,
-          "conquestGrade": 24,
-          "realm": "사도바 03"
-        },
-        {
           "nickname": "구이",
           "job": "주문각인사",
           "level": 93,
           "conquestGrade": 26,
+          "realm": "사도바 03"
+        },
+        {
+          "nickname": "산산",
+          "job": "태양감시자",
+          "level": 93,
+          "conquestGrade": 24,
           "realm": "사도바 03"
         },
         {
@@ -13425,14 +13432,14 @@
           "realm": "사도바 03"
         },
         {
-          "nickname": "강심장",
+          "nickname": "강삐뚤",
           "job": "환영검사",
           "level": 94,
           "conquestGrade": 26,
           "realm": "사도바 03"
         },
         {
-          "nickname": "강삐뚤",
+          "nickname": "강심장",
           "job": "환영검사",
           "level": 94,
           "conquestGrade": 26,
@@ -13628,15 +13635,15 @@
           "realm": "사도바 03"
         },
         {
-          "nickname": "강설윤",
-          "job": "향사수",
+          "nickname": "강신사",
+          "job": "주문각인사",
           "level": 93,
           "conquestGrade": 26,
           "realm": "사도바 03"
         },
         {
-          "nickname": "강신사",
-          "job": "주문각인사",
+          "nickname": "강설윤",
+          "job": "향사수",
           "level": 93,
           "conquestGrade": 26,
           "realm": "사도바 03"
@@ -14059,7 +14066,7 @@
     "뀨우우|사도바": {
       "guildName": "뀨우우",
       "world": "사도바",
-      "memberCount": 22,
+      "memberCount": 23,
       "members": [
         {
           "nickname": "어둑서니",
@@ -14210,6 +14217,13 @@
         },
         {
           "nickname": "수댕",
+          "job": "환영검사",
+          "level": 93,
+          "conquestGrade": 26,
+          "realm": "사도바 04"
+        },
+        {
+          "nickname": "꾸우우",
           "job": "환영검사",
           "level": 93,
           "conquestGrade": 26,
@@ -14734,17 +14748,17 @@
           "realm": "사도바 05"
         },
         {
-          "nickname": "제베몬",
-          "job": "향사수",
-          "level": 93,
-          "conquestGrade": 25,
-          "realm": "사도바 05"
-        },
-        {
           "nickname": "빙어몬",
           "job": "주문각인사",
           "level": 93,
           "conquestGrade": 26,
+          "realm": "사도바 05"
+        },
+        {
+          "nickname": "제베몬",
+          "job": "향사수",
+          "level": 93,
+          "conquestGrade": 25,
           "realm": "사도바 05"
         },
         {
@@ -15296,5 +15310,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-30T11:31:19.398Z"
+  "updatedAt": "2026-12-31T01:11:16.187Z"
 }
